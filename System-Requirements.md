@@ -3,4 +3,13 @@
 The application should be a PC application.
 
 ## User Interface
-## Species classification function
+### main page
+
+* searching function
+
+* species classification introduction
+
+### species pages
+
+* a separate page for each species
+
