@@ -2,14 +2,15 @@
 
 The application should be a PC application.
 
-## User Interface
-### main page
+First stage contains the follows:
 
-* searching function
+* It should have user interfaces.
 
-* species classification introduction
+* It should have a welcome page before entering the main page.
 
-### species pages
+* It should have a species search function, including exact search and fuzzy search.
 
-* a separate page for each species
+* It should have an "all classification" page to show all species in high level classification. More pages should be provided for display lower level classification.
+
+* Each species should have a separate page to display.
 
