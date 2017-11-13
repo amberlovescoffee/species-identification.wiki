@@ -1,5 +1,3 @@
-# System view design
-
 * This is the pages link sequences:
   [[https://github.com/amberlovescoffee/species-identification/blob/master/documents/image/sequences.png|alt=pages_sequences]]
 
