@@ -1,1 +1,1 @@
-[main]./main.png
+[main](./main.png)
