@@ -1,4 +1,4 @@
-Besides species tables, the database contains at least 15 tables:
+Besides species tables, the database contains at least 15 tables. There can be infra-orders or other levels, and database tables will be adjusted in progress.
 
 * kingdom
 
