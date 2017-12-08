@@ -1,5 +1,3 @@
-# System Requirements
-
 The application should be a website application.
 
 First stage contains the follows:
